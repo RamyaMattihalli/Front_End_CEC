@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+body{
+    background-color: rgb(205, 224, 208);
+}
+form{
+    margin-left: 200px;
+    padding: 50px;
+    background-color: brown;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+label{
+    color: blueviolet;
+    background-color: bisque;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.joke{
+    border: 2px solid gold;
+    padding-left: 20px;
+    border-radius: 30px;
+}
+    </style>
+</head>
+<body>
+    <header>City Engineering College</header>
+    <nav>
+        <ul>
+            <li><a href="forms.html" target="_blanks">Forms</li></a>
+            <li><a href="../Day1/HTML/tables.html" target="_blanks">Table</li></a>
+       </ul>
+    </nav>
+    <h1 style="text-align: center; color: rgb(10, 48, 214); ">Basic Form</h1>
+    <form action= "/submit" method="POST">
+        <div class="joke">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required /><br /><br />
+        </div>
+        <div class="joke">
+       <label for="email">Email:</label>
+        <input type="email" id="email" email="email" required /><br /><br />
+        </div>
+        <label for="male">Male</label>
+        <input type="radio" id="male" name="gender" value="male"  />
+        <label for="female">Female</label>
+        <input
+        type="radio"
+        id="female"
+        name="gender"
+        value="famale"
+        /><br /><br />
+    </body>
+</html>
